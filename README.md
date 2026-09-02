@@ -101,9 +101,9 @@ A dated, running log of every pwn challenge I solve, and the ones I do not. Heap
 
 <div align="center">
 
-*Trust the process." - My Princess.*
+*"Trust the process." - My Princess.*
 
-</div>
+</>
 
 <pre align="center">
 kaizen@dragon ~ % exit
