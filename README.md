@@ -78,18 +78,7 @@ A dated, running log of every pwn challenge I solve, and the ones I do not. Heap
 </tr>
 </table>
 
----
 
-<h3 align="center">GitHub Stats</h3>
-
-<p align="center">
-
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=akn-cybersec&theme=react-dark&bg_color=0D1117&color=00FF9C&line=00FF9C&point=ffffff&hide_border=true" width="95%" />
-</p>
-
----
 
 <h3 align="center">Connect</h3>
 
