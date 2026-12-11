@@ -58,12 +58,12 @@ Portfolio: https://akn-cybersec.vercel.app/
 <tr>
 <td width="50%" valign="top">
 
-**[binja](https://github.com/akn-cybersec/binja)**
+**[bleak](https://github.com/akn-cybersec/bleak)**
 
 Lightweight ELF analysis and patching tool. Capstone-backed disassembly, cross-reference scanning, protection detection, ROP gadget search, all from a REPL. No libelf, one dependency, built for CTF speed.
 
-![Stars](https://img.shields.io/github/stars/akn-cybersec/binja?style=flat-square&color=00FF9C)
-![Forks](https://img.shields.io/github/forks/akn-cybersec/binja?style=flat-square&color=00FF9C)
+![Stars](https://img.shields.io/github/stars/akn-cybersec/bleak?style=flat-square&color=00FF9C)
+![Forks](https://img.shields.io/github/forks/akn-cybersec/bleak?style=flat-square&color=00FF9C)
 
 </td>
 <td width="50%" valign="top">
